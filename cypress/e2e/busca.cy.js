@@ -25,6 +25,7 @@ describe('US-012-Funcionalidade: Busca de filmes', () => {
             cy.get('#search-button').click({force: true})
             cy.get('#results-section').should('contain', filmes.titulo)
         })
+    
     }); 
 
 });
